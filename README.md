@@ -1,4 +1,15 @@
-# Lokesh G – React Portfolio
+Welcome to my personal portfolio website!
+https://symphonious-klepon-cbeec8.netlify.app/
+- HTML
+- CSS
+- JavaScript
+- React
+- Vite
+Python Full Stack Developer passionate about building modern, responsive web applications.
+GitHub: https://github.com/Lokesh-G12
+
+
+
 
 ## Run locally
 ```
